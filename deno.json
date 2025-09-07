@@ -1,0 +1,13 @@
+{
+  "name": "@char/citrus",
+  "description": "charlotte's idiolectical typescript runtime utility suffixes",
+  "version": "0.1.0",
+  "exports": {
+    ".": "./mod.ts"
+  },
+  "lint": {
+    "rules": {
+      "exclude": ["ban-types", "no-explicit-any"]
+    }
+  }
+}
